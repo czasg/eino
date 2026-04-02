@@ -1064,31 +1064,6 @@ func TestConcatToolCalls(t *testing.T) {
 		assert.EqualValues(t, expectedToolCall, tc[0])
 	})
 
-	t.Run("different_tool_id", func(t *testing.T) {
-		givenToolCalls := []ToolCall{
-			{
-				Index: generic.PtrOf(0),
-				ID:    "tool_call_id",
-				Type:  "function",
-				Function: FunctionCall{
-					Name: "tool_name",
-				},
-			},
-			{
-				Index: generic.PtrOf(0),
-				ID:    "tool_call_id_1",
-				Type:  "function",
-				Function: FunctionCall{
-					Name:      "tool_name",
-					Arguments: "call me please",
-				},
-			},
-		}
-
-		_, err := concatToolCalls(givenToolCalls)
-		assert.ErrorContains(t, err, "cannot concat ToolCalls with different tool id")
-	})
-
 	t.Run("different_tool_type", func(t *testing.T) {
 		givenToolCalls := []ToolCall{
 			{

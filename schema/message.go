@@ -1452,56 +1452,60 @@ func concatToolCalls(chunks []ToolCall) ([]ToolCall, error) {
 
 	var args strings.Builder
 	for k, v := range m {
-		index := k
-		toolCall := ToolCall{Index: &index}
-		if len(v) > 0 {
-			toolCall = chunks[v[0]]
+		groups := splitChunkGroups(chunks, v)
+
+		for _, group := range groups {
+			index := k
+			toolCall := ToolCall{Index: &index}
+			if len(group) > 0 {
+				toolCall = chunks[group[0]]
+			}
+
+			args.Reset()
+			toolID, toolType, toolName := "", "", "" // these field will output atomically in any chunk
+
+			for _, n := range group {
+				chunk := chunks[n]
+				if chunk.ID != "" {
+					if toolID == "" {
+						toolID = chunk.ID
+					} else if toolID != chunk.ID {
+						return nil, fmt.Errorf("cannot concat ToolCalls with different tool id: '%s' '%s'", toolID, chunk.ID)
+					}
+
+				}
+
+				if chunk.Type != "" {
+					if toolType == "" {
+						toolType = chunk.Type
+					} else if toolType != chunk.Type {
+						return nil, fmt.Errorf("cannot concat ToolCalls with different tool type: '%s' '%s'", toolType, chunk.Type)
+					}
+				}
+
+				if chunk.Function.Name != "" {
+					if toolName == "" {
+						toolName = chunk.Function.Name
+					} else if toolName != chunk.Function.Name {
+						return nil, fmt.Errorf("cannot concat ToolCalls with different tool name: '%s' '%s'", toolName, chunk.Function.Name)
+					}
+				}
+
+				if chunk.Function.Arguments != "" {
+					_, err := args.WriteString(chunk.Function.Arguments)
+					if err != nil {
+						return nil, err
+					}
+				}
+			}
+
+			toolCall.ID = toolID
+			toolCall.Type = toolType
+			toolCall.Function.Name = toolName
+			toolCall.Function.Arguments = args.String()
+
+			merged = append(merged, toolCall)
 		}
-
-		args.Reset()
-		toolID, toolType, toolName := "", "", "" // these field will output atomically in any chunk
-
-		for _, n := range v {
-			chunk := chunks[n]
-			if chunk.ID != "" {
-				if toolID == "" {
-					toolID = chunk.ID
-				} else if toolID != chunk.ID {
-					return nil, fmt.Errorf("cannot concat ToolCalls with different tool id: '%s' '%s'", toolID, chunk.ID)
-				}
-
-			}
-
-			if chunk.Type != "" {
-				if toolType == "" {
-					toolType = chunk.Type
-				} else if toolType != chunk.Type {
-					return nil, fmt.Errorf("cannot concat ToolCalls with different tool type: '%s' '%s'", toolType, chunk.Type)
-				}
-			}
-
-			if chunk.Function.Name != "" {
-				if toolName == "" {
-					toolName = chunk.Function.Name
-				} else if toolName != chunk.Function.Name {
-					return nil, fmt.Errorf("cannot concat ToolCalls with different tool name: '%s' '%s'", toolName, chunk.Function.Name)
-				}
-			}
-
-			if chunk.Function.Arguments != "" {
-				_, err := args.WriteString(chunk.Function.Arguments)
-				if err != nil {
-					return nil, err
-				}
-			}
-		}
-
-		toolCall.ID = toolID
-		toolCall.Type = toolType
-		toolCall.Function.Name = toolName
-		toolCall.Function.Arguments = args.String()
-
-		merged = append(merged, toolCall)
 	}
 
 	if len(merged) > 1 {
@@ -1520,6 +1524,37 @@ func concatToolCalls(chunks []ToolCall) ([]ToolCall, error) {
 	}
 
 	return merged, nil
+}
+
+func splitChunkGroups(chunks []ToolCall, indices []int) [][]int {
+	if len(indices) == 0 {
+		return nil
+	}
+
+	var groups [][]int
+	var current []int
+	currentID := ""
+
+	for _, idx := range indices {
+		id := chunks[idx].ID
+		if id != "" && currentID != "" && id != currentID {
+			// New non-empty ID differs from current group's ID — start a new group
+			groups = append(groups, current)
+			current = []int{idx}
+			currentID = id
+		} else {
+			current = append(current, idx)
+			if id != "" {
+				currentID = id
+			}
+		}
+	}
+
+	if len(current) > 0 {
+		groups = append(groups, current)
+	}
+
+	return groups
 }
 
 func concatAssistantMultiContent(parts []MessageOutputPart) ([]MessageOutputPart, error) {
