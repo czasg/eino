@@ -24,8 +24,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/cloudwego/eino/internal"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/internal"
+	"github.com/czasg/eino/schema"
 )
 
 type AsyncIterator[T any] struct {

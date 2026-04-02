@@ -24,7 +24,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/cloudwego/eino/internal/generic"
+	"github.com/czasg/eino/internal/generic"
 )
 
 func TestMessageTemplate(t *testing.T) {

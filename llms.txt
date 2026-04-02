@@ -7,9 +7,9 @@
 
 ## Repositories
 
-- [eino](https://github.com/cloudwego/eino) — core framework (this repo)
-- [eino-ext](https://github.com/cloudwego/eino-ext) — component integrations (OpenAI, Ark, Ollama, Redis, S3, …)
-- [eino-examples](https://github.com/cloudwego/eino-examples) — runnable example applications
+- [eino](https://github.com/czasg/eino) — core framework (this repo)
+- [eino-ext](https://github.com/czasg/eino-ext) — component integrations (OpenAI, Ark, Ollama, Redis, S3, …)
+- [eino-examples](https://github.com/czasg/eino-examples) — runnable example applications
 
 ## Overview & Background
 

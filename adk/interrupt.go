@@ -23,8 +23,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/cloudwego/eino/internal/core"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/internal/core"
+	"github.com/czasg/eino/schema"
 )
 
 // ResumeInfo holds all the information necessary to resume an interrupted agent execution.

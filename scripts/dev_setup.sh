@@ -21,9 +21,9 @@
 #      ext/ and examples/ (go.work is already in .gitignore)
 #
 # RESULTING LAYOUT
-#   eino/               ← you are here (github.com/cloudwego/eino)
-#   eino/ext/           ← github.com/cloudwego/eino-ext  (full git repo)
-#   eino/examples/      ← github.com/cloudwego/eino-examples  (full git repo)
+#   eino/               ← you are here (github.com/czasg/eino)
+#   eino/ext/           ← github.com/czasg/eino-ext  (full git repo)
+#   eino/examples/      ← github.com/czasg/eino-examples  (full git repo)
 #   eino/go.work        ← wires all modules together (gitignored)
 #
 # WORKING ACROSS REPOS
@@ -51,8 +51,8 @@ cd "$REPO_ROOT"
 
 EXT_DIR="ext"
 EXAMPLES_DIR="examples"
-EINO_EXT_REPO="https://github.com/cloudwego/eino-ext"
-EINO_EXAMPLES_REPO="https://github.com/cloudwego/eino-examples"
+EINO_EXT_REPO="https://github.com/czasg/eino-ext"
+EINO_EXAMPLES_REPO="https://github.com/czasg/eino-examples"
 
 # Parse flags
 RESET=false
@@ -115,8 +115,8 @@ fi
 
 echo ""
 echo "Done. Your workspace includes:"
-echo "  .             — github.com/cloudwego/eino"
-echo "  $EXT_DIR/          — github.com/cloudwego/eino-ext ($(find "$EXT_DIR" -name "go.mod" | wc -l | tr -d ' ') modules)"
-echo "  $EXAMPLES_DIR/  — github.com/cloudwego/eino-examples ($(find "$EXAMPLES_DIR" -name "go.mod" | wc -l | tr -d ' ') modules)"
+echo "  .             — github.com/czasg/eino"
+echo "  $EXT_DIR/          — github.com/czasg/eino-ext ($(find "$EXT_DIR" -name "go.mod" | wc -l | tr -d ' ') modules)"
+echo "  $EXAMPLES_DIR/  — github.com/czasg/eino-examples ($(find "$EXAMPLES_DIR" -name "go.mod" | wc -l | tr -d ' ') modules)"
 echo ""
 echo "Run 'go build ./...' or open this directory in your editor."

@@ -21,10 +21,10 @@ import (
 	"fmt"
 	"reflect"
 
-	"github.com/cloudwego/eino/callbacks"
-	icb "github.com/cloudwego/eino/internal/callbacks"
-	"github.com/cloudwego/eino/internal/generic"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/callbacks"
+	icb "github.com/czasg/eino/internal/callbacks"
+	"github.com/czasg/eino/internal/generic"
+	"github.com/czasg/eino/schema"
 )
 
 type on[T any] func(context.Context, T) (context.Context, T)

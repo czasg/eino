@@ -20,8 +20,8 @@ package internal
 import (
 	"context"
 
-	"github.com/cloudwego/eino/adk"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/adk"
+	"github.com/czasg/eino/schema"
 )
 
 // ClearToolResultConfig configures the tool result clearing middleware.

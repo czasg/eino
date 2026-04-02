@@ -21,9 +21,9 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/cloudwego/eino/adk"
-	"github.com/cloudwego/eino/adk/internal"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/adk"
+	"github.com/czasg/eino/adk/internal"
+	"github.com/czasg/eino/schema"
 )
 
 // Config defines the configuration options for the patch tool calls middleware.

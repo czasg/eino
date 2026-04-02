@@ -28,7 +28,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/schema"
 )
 
 type midStr string

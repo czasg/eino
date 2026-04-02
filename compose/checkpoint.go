@@ -20,9 +20,9 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/cloudwego/eino/internal/core"
-	"github.com/cloudwego/eino/internal/serialization"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/internal/core"
+	"github.com/czasg/eino/internal/serialization"
+	"github.com/czasg/eino/schema"
 )
 
 func init() {

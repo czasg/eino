@@ -23,10 +23,10 @@ import (
 	"fmt"
 	"regexp"
 
-	"github.com/cloudwego/eino/adk"
-	"github.com/cloudwego/eino/components/model"
-	"github.com/cloudwego/eino/components/tool"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/adk"
+	"github.com/czasg/eino/components/model"
+	"github.com/czasg/eino/components/tool"
+	"github.com/czasg/eino/schema"
 )
 
 // Config is the configuration for the tool search middleware.

@@ -17,8 +17,8 @@
 package retriever
 
 import (
-	"github.com/cloudwego/eino/callbacks"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/callbacks"
+	"github.com/czasg/eino/schema"
 )
 
 // CallbackInput is the input for the retriever callback.

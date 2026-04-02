@@ -1,4 +1,4 @@
-module github.com/cloudwego/eino
+module github.com/czasg/eino
 
 go 1.18
 

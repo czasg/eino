@@ -17,7 +17,7 @@
 package summarization
 
 import (
-	"github.com/cloudwego/eino/adk"
+	"github.com/czasg/eino/adk"
 )
 
 type CustomizedAction struct {

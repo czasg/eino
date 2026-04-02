@@ -23,18 +23,18 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/cloudwego/eino/adk"
-	"github.com/cloudwego/eino/callbacks"
-	"github.com/cloudwego/eino/components"
-	"github.com/cloudwego/eino/components/document"
-	"github.com/cloudwego/eino/components/embedding"
-	"github.com/cloudwego/eino/components/indexer"
-	"github.com/cloudwego/eino/components/model"
-	"github.com/cloudwego/eino/components/prompt"
-	"github.com/cloudwego/eino/components/retriever"
-	"github.com/cloudwego/eino/components/tool"
-	"github.com/cloudwego/eino/compose"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/adk"
+	"github.com/czasg/eino/callbacks"
+	"github.com/czasg/eino/components"
+	"github.com/czasg/eino/components/document"
+	"github.com/czasg/eino/components/embedding"
+	"github.com/czasg/eino/components/indexer"
+	"github.com/czasg/eino/components/model"
+	"github.com/czasg/eino/components/prompt"
+	"github.com/czasg/eino/components/retriever"
+	"github.com/czasg/eino/components/tool"
+	"github.com/czasg/eino/compose"
+	"github.com/czasg/eino/schema"
 )
 
 func TestNewComponentTemplate(t *testing.T) {

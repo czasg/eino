@@ -23,15 +23,15 @@ import (
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
 
-	"github.com/cloudwego/eino/callbacks"
-	"github.com/cloudwego/eino/components/document"
-	"github.com/cloudwego/eino/components/embedding"
-	"github.com/cloudwego/eino/components/model"
-	"github.com/cloudwego/eino/components/retriever"
-	mockDocument "github.com/cloudwego/eino/internal/mock/components/document"
-	mockEmbedding "github.com/cloudwego/eino/internal/mock/components/embedding"
-	mockRetriever "github.com/cloudwego/eino/internal/mock/components/retriever"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/callbacks"
+	"github.com/czasg/eino/components/document"
+	"github.com/czasg/eino/components/embedding"
+	"github.com/czasg/eino/components/model"
+	"github.com/czasg/eino/components/retriever"
+	mockDocument "github.com/czasg/eino/internal/mock/components/document"
+	mockEmbedding "github.com/czasg/eino/internal/mock/components/embedding"
+	mockRetriever "github.com/czasg/eino/internal/mock/components/retriever"
+	"github.com/czasg/eino/schema"
 )
 
 var optionSuccess = true

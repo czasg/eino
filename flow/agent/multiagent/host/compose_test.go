@@ -25,12 +25,12 @@ import (
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
 
-	"github.com/cloudwego/eino/components/prompt"
-	"github.com/cloudwego/eino/compose"
-	"github.com/cloudwego/eino/flow/agent"
-	"github.com/cloudwego/eino/internal/generic"
-	"github.com/cloudwego/eino/internal/mock/components/model"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/components/prompt"
+	"github.com/czasg/eino/compose"
+	"github.com/czasg/eino/flow/agent"
+	"github.com/czasg/eino/internal/generic"
+	"github.com/czasg/eino/internal/mock/components/model"
+	"github.com/czasg/eino/schema"
 )
 
 func TestHostMultiAgent(t *testing.T) {

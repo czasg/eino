@@ -22,8 +22,8 @@ import (
 	"runtime/debug"
 	"time"
 
-	"github.com/cloudwego/eino/internal"
-	"github.com/cloudwego/eino/internal/safe"
+	"github.com/czasg/eino/internal"
+	"github.com/czasg/eino/internal/safe"
 )
 
 type channel interface {

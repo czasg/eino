@@ -34,7 +34,7 @@ package supervisor
 import (
 	"context"
 
-	"github.com/cloudwego/eino/adk"
+	"github.com/czasg/eino/adk"
 )
 
 type Config struct {

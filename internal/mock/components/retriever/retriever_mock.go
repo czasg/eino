@@ -29,8 +29,8 @@ import (
 	context "context"
 	reflect "reflect"
 
-	retriever "github.com/cloudwego/eino/components/retriever"
-	schema "github.com/cloudwego/eino/schema"
+	retriever "github.com/czasg/eino/components/retriever"
+	schema "github.com/czasg/eino/schema"
 	gomock "go.uber.org/mock/gomock"
 )
 

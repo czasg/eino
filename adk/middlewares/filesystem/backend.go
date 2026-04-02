@@ -18,7 +18,7 @@
 package filesystem
 
 import (
-	"github.com/cloudwego/eino/adk/filesystem"
+	"github.com/czasg/eino/adk/filesystem"
 )
 
 type FileInfo = filesystem.FileInfo

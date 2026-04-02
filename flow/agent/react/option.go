@@ -19,14 +19,14 @@ package react
 import (
 	"context"
 
-	"github.com/cloudwego/eino/callbacks"
-	"github.com/cloudwego/eino/components/model"
-	"github.com/cloudwego/eino/components/tool"
-	"github.com/cloudwego/eino/compose"
-	"github.com/cloudwego/eino/flow/agent"
-	"github.com/cloudwego/eino/internal"
-	"github.com/cloudwego/eino/schema"
-	ub "github.com/cloudwego/eino/utils/callbacks"
+	"github.com/czasg/eino/callbacks"
+	"github.com/czasg/eino/components/model"
+	"github.com/czasg/eino/components/tool"
+	"github.com/czasg/eino/compose"
+	"github.com/czasg/eino/flow/agent"
+	"github.com/czasg/eino/internal"
+	"github.com/czasg/eino/schema"
+	ub "github.com/czasg/eino/utils/callbacks"
 )
 
 // WithToolOptions returns an agent option that specifies tool.Option for the tools in agent.

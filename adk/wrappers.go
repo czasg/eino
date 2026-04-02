@@ -21,13 +21,13 @@ import (
 	"errors"
 	"reflect"
 
-	"github.com/cloudwego/eino/callbacks"
-	"github.com/cloudwego/eino/components"
-	"github.com/cloudwego/eino/components/model"
-	"github.com/cloudwego/eino/components/tool"
-	"github.com/cloudwego/eino/compose"
-	"github.com/cloudwego/eino/internal/generic"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/callbacks"
+	"github.com/czasg/eino/components"
+	"github.com/czasg/eino/components/model"
+	"github.com/czasg/eino/components/tool"
+	"github.com/czasg/eino/compose"
+	"github.com/czasg/eino/internal/generic"
+	"github.com/czasg/eino/schema"
 )
 
 type generateEndpoint func(ctx context.Context, input []*schema.Message, opts ...model.Option) (*schema.Message, error)

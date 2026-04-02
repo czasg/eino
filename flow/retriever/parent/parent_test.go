@@ -21,8 +21,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/cloudwego/eino/components/retriever"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/components/retriever"
+	"github.com/czasg/eino/schema"
 )
 
 type testRetriever struct{}

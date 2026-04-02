@@ -19,7 +19,7 @@ package model
 import (
 	"context"
 
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/schema"
 )
 
 // BaseChatModel defines the core interface for all chat model implementations.

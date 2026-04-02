@@ -23,9 +23,9 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/cloudwego/eino/components"
-	"github.com/cloudwego/eino/internal/core"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/components"
+	"github.com/czasg/eino/internal/core"
+	"github.com/czasg/eino/schema"
 )
 
 // ComponentOfAgent is the component type identifier for ADK agents in callbacks.

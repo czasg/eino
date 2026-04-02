@@ -17,8 +17,8 @@
 package document
 
 import (
-	"github.com/cloudwego/eino/callbacks"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/callbacks"
+	"github.com/czasg/eino/schema"
 )
 
 // TransformerCallbackInput is the input for the transformer callback.

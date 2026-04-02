@@ -29,8 +29,8 @@ import (
 	context "context"
 	reflect "reflect"
 
-	indexer "github.com/cloudwego/eino/components/indexer"
-	schema "github.com/cloudwego/eino/schema"
+	indexer "github.com/czasg/eino/components/indexer"
+	schema "github.com/czasg/eino/schema"
 	gomock "go.uber.org/mock/gomock"
 )
 

@@ -27,7 +27,7 @@
 //
 // Concrete implementations (OpenAI, Ark, Ollama, …) live in eino-ext:
 //
-//	github.com/cloudwego/eino-ext/components/model/
+//	github.com/czasg/eino-ext/components/model/
 //
 // # Interface Hierarchy
 //

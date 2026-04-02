@@ -22,7 +22,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/cloudwego/eino/internal/generic"
+	"github.com/czasg/eino/internal/generic"
 )
 
 var (

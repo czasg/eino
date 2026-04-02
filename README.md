@@ -1,12 +1,12 @@
 # Eino
 
 ![coverage](https://raw.githubusercontent.com/cloudwego/eino/badges/.badges/main/coverage.svg)
-[![Release](https://img.shields.io/github/v/release/cloudwego/eino)](https://github.com/cloudwego/eino/releases)
+[![Release](https://img.shields.io/github/v/release/cloudwego/eino)](https://github.com/czasg/eino/releases)
 [![WebSite](https://img.shields.io/website?up_message=cloudwego&url=https%3A%2F%2Fwww.cloudwego.io%2F)](https://www.cloudwego.io/)
-[![License](https://img.shields.io/github/license/cloudwego/eino)](https://github.com/cloudwego/eino/blob/main/LICENSE)
-[![Go Report Card](https://goreportcard.com/badge/github.com/cloudwego/eino)](https://goreportcard.com/report/github.com/cloudwego/eino)
+[![License](https://img.shields.io/github/license/cloudwego/eino)](https://github.com/czasg/eino/blob/main/LICENSE)
+[![Go Report Card](https://goreportcard.com/badge/github.com/czasg/eino)](https://goreportcard.com/report/github.com/czasg/eino)
 [![OpenIssue](https://img.shields.io/github/issues/cloudwego/eino)](https://github.com/cloudwego/kitex/eino)
-[![ClosedIssue](https://img.shields.io/github/issues-closed/cloudwego/eino)](https://github.com/cloudwego/eino/issues?q=is%3Aissue+is%3Aclosed)
+[![ClosedIssue](https://img.shields.io/github/issues-closed/cloudwego/eino)](https://github.com/czasg/eino/issues?q=is%3Aissue+is%3Aclosed)
 ![Stars](https://img.shields.io/github/stars/cloudwego/eino)
 ![Forks](https://img.shields.io/github/forks/cloudwego/eino)
 
@@ -17,10 +17,10 @@ English | [中文](README.zh_CN.md)
 **Eino['aino]** is an LLM application development framework in Golang. It draws from LangChain, Google ADK, and other open-source frameworks, and is designed to follow Golang conventions.
 
 Eino provides:
-- **[Components](https://github.com/cloudwego/eino-ext)**: reusable building blocks like `ChatModel`, `Tool`, `Retriever`, and `ChatTemplate`, with official implementations for OpenAI, Ollama, and more.
+- **[Components](https://github.com/czasg/eino-ext)**: reusable building blocks like `ChatModel`, `Tool`, `Retriever`, and `ChatTemplate`, with official implementations for OpenAI, Ollama, and more.
 - **Agent Development Kit (ADK)**: build AI agents with tool use, multi-agent coordination, context management, interrupt/resume for human-in-the-loop, and ready-to-use agent patterns.
 - **Composition**: connect components into graphs and workflows that can run standalone or be exposed as tools for agents.
-- **[Examples](https://github.com/cloudwego/eino-examples)**: working code for common patterns and real-world use cases.
+- **[Examples](https://github.com/czasg/eino-examples)**: working code for common patterns and real-world use cases.
 
 ![](.github/static/img/eino/eino_concept.jpeg)
 
@@ -66,7 +66,7 @@ agent, _ := adk.NewChatModelAgent(ctx, &adk.ChatModelAgentConfig{
 
 The agent handles the ReAct loop internally — it decides when to call tools and when to respond.
 
-→ [ChatModelAgent examples](https://github.com/cloudwego/eino-examples/tree/main/adk/intro) · [docs](https://www.cloudwego.io/docs/eino/core_modules/eino_adk/agent_implementation/chat_model/)
+→ [ChatModelAgent examples](https://github.com/czasg/eino-examples/tree/main/adk/intro) · [docs](https://www.cloudwego.io/docs/eino/core_modules/eino_adk/agent_implementation/chat_model/)
 
 ## DeepAgent
 
@@ -89,7 +89,7 @@ iter := runner.Query(ctx, "Analyze the sales data in report.csv and generate a s
 
 DeepAgent can be configured to coordinate multiple specialized agents, run shell commands, execute Python code, and search the web.
 
-→ [DeepAgent example](https://github.com/cloudwego/eino-examples/tree/main/adk/multiagent/deep) · [docs](https://www.cloudwego.io/docs/eino/core_modules/eino_adk/agent_implementation/deepagents/)
+→ [DeepAgent example](https://github.com/czasg/eino-examples/tree/main/adk/multiagent/deep) · [docs](https://www.cloudwego.io/docs/eino/core_modules/eino_adk/agent_implementation/deepagents/)
 
 ## Composition
 
@@ -127,7 +127,7 @@ agent, _ := adk.NewChatModelAgent(ctx, &adk.ChatModelAgentConfig{
 
 This lets you build domain-specific pipelines with exact control, then let agents decide when to use them.
 
-→ [GraphTool examples](https://github.com/cloudwego/eino-examples/tree/main/adk/common/tool/graphtool) · [compose docs](https://www.cloudwego.io/docs/eino/core_modules/chain_and_graph_orchestration/)
+→ [GraphTool examples](https://github.com/czasg/eino-examples/tree/main/adk/common/tool/graphtool) · [compose docs](https://www.cloudwego.io/docs/eino/core_modules/chain_and_graph_orchestration/)
 
 # Key Features
 
@@ -135,7 +135,7 @@ This lets you build domain-specific pipelines with exact control, then let agent
 
 Eino defines component abstractions (ChatModel, Tool, Retriever, Embedding, etc.) with official implementations for OpenAI, Claude, Gemini, Ark, Ollama, Elasticsearch, and more.
 
-→ [eino-ext](https://github.com/cloudwego/eino-ext)
+→ [eino-ext](https://github.com/czasg/eino-ext)
 
 ## Stream Processing
 
@@ -153,7 +153,7 @@ Inject logging, tracing, and metrics at fixed points (OnStart, OnEnd, OnError, O
 
 Any agent or tool can pause execution for human input and resume from checkpoint. The framework handles state persistence and routing.
 
-→ [docs](https://www.cloudwego.io/docs/eino/core_modules/eino_adk/agent_hitl/) · [examples](https://github.com/cloudwego/eino-examples/tree/main/adk/human-in-the-loop)
+→ [docs](https://www.cloudwego.io/docs/eino/core_modules/eino_adk/agent_hitl/) · [examples](https://github.com/czasg/eino-examples/tree/main/adk/human-in-the-loop)
 
 # Framework Structure
 
@@ -163,11 +163,11 @@ The Eino framework consists of:
 
 - Eino (this repo): Type definitions, streaming mechanism, component abstractions, orchestration, agent implementations, aspect mechanisms
 
-- [EinoExt](https://github.com/cloudwego/eino-ext): Component implementations, callback handlers, usage examples, evaluators, prompt optimizers
+- [EinoExt](https://github.com/czasg/eino-ext): Component implementations, callback handlers, usage examples, evaluators, prompt optimizers
 
-- [Eino Devops](https://github.com/cloudwego/eino-ext/tree/main/devops): Visualized development and debugging
+- [Eino Devops](https://github.com/czasg/eino-ext/tree/main/devops): Visualized development and debugging
 
-- [EinoExamples](https://github.com/cloudwego/eino-examples): Example applications and best practices
+- [EinoExamples](https://github.com/czasg/eino-examples): Example applications and best practices
 
 ## Documentation
 
@@ -199,7 +199,7 @@ Do **not** create a public GitHub issue.
 
 ## Contact
 - Membership: [COMMUNITY MEMBERSHIP](https://github.com/cloudwego/community/blob/main/COMMUNITY_MEMBERSHIP.md)
-- Issues: [Issues](https://github.com/cloudwego/eino/issues)
+- Issues: [Issues](https://github.com/czasg/eino/issues)
 - Lark: Scan the QR code below with [Feishu](https://www.feishu.cn/en/) to join the CloudWeGo/eino user group.
 
 &ensp;&ensp;&ensp; <img src=".github/static/img/eino/lark_group_zh.png" alt="LarkGroup" width="200"/>

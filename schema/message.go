@@ -32,8 +32,8 @@ import (
 	"github.com/nikolalohinski/gonja/parser"
 	"github.com/slongfield/pyfmt"
 
-	"github.com/cloudwego/eino/internal"
-	"github.com/cloudwego/eino/internal/generic"
+	"github.com/czasg/eino/internal"
+	"github.com/czasg/eino/internal/generic"
 )
 
 func init() {

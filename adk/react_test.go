@@ -30,11 +30,11 @@ import (
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
 
-	"github.com/cloudwego/eino/components/model"
-	"github.com/cloudwego/eino/components/tool"
-	"github.com/cloudwego/eino/compose"
-	mockModel "github.com/cloudwego/eino/internal/mock/components/model"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/components/model"
+	"github.com/czasg/eino/components/tool"
+	"github.com/czasg/eino/compose"
+	mockModel "github.com/czasg/eino/internal/mock/components/model"
+	"github.com/czasg/eino/schema"
 )
 
 type testModelWrapper struct {

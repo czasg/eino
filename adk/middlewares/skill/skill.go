@@ -27,12 +27,12 @@ import (
 
 	"github.com/slongfield/pyfmt"
 
-	"github.com/cloudwego/eino/adk"
-	"github.com/cloudwego/eino/adk/internal"
-	"github.com/cloudwego/eino/components/model"
-	"github.com/cloudwego/eino/components/tool"
-	"github.com/cloudwego/eino/compose"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/adk"
+	"github.com/czasg/eino/adk/internal"
+	"github.com/czasg/eino/components/model"
+	"github.com/czasg/eino/components/tool"
+	"github.com/czasg/eino/compose"
+	"github.com/czasg/eino/schema"
 )
 
 type ContextMode string

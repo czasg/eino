@@ -23,9 +23,9 @@ import (
 	"errors"
 	"io"
 
-	"github.com/cloudwego/eino/components/model"
-	"github.com/cloudwego/eino/compose"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/components/model"
+	"github.com/czasg/eino/compose"
+	"github.com/czasg/eino/schema"
 )
 
 // ErrExceedMaxIterations indicates the agent reached the maximum iterations limit.

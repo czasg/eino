@@ -27,11 +27,11 @@ import (
 	"github.com/bytedance/sonic"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/cloudwego/eino/components/tool"
-	"github.com/cloudwego/eino/internal/callbacks"
-	"github.com/cloudwego/eino/internal/generic"
-	"github.com/cloudwego/eino/internal/serialization"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/components/tool"
+	"github.com/czasg/eino/internal/callbacks"
+	"github.com/czasg/eino/internal/generic"
+	"github.com/czasg/eino/internal/serialization"
+	"github.com/czasg/eino/schema"
 )
 
 type inMemoryStore struct {

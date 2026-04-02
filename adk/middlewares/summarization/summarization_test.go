@@ -25,9 +25,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
 
-	"github.com/cloudwego/eino/adk"
-	mockModel "github.com/cloudwego/eino/internal/mock/components/model"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/adk"
+	mockModel "github.com/czasg/eino/internal/mock/components/model"
+	"github.com/czasg/eino/schema"
 )
 
 func TestNew(t *testing.T) {

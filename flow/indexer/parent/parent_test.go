@@ -24,9 +24,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/cloudwego/eino/components/document"
-	"github.com/cloudwego/eino/components/indexer"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/components/document"
+	"github.com/czasg/eino/components/indexer"
+	"github.com/czasg/eino/schema"
 )
 
 type testIndexer struct{}

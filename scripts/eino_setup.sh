@@ -21,9 +21,9 @@
 # RESULTING LAYOUT
 #   your-project/
 #   ├── _eino/
-#   │   ├── eino/          ← github.com/cloudwego/eino (core framework)
-#   │   ├── eino-ext/      ← github.com/cloudwego/eino-ext (components & integrations)
-#   │   └── eino-examples/ ← github.com/cloudwego/eino-examples (patterns & recipes)
+#   │   ├── eino/          ← github.com/czasg/eino (core framework)
+#   │   ├── eino-ext/      ← github.com/czasg/eino-ext (components & integrations)
+#   │   └── eino-examples/ ← github.com/czasg/eino-examples (patterns & recipes)
 #   └── ... your code
 #
 # NOTE: _eino/ is read-only reference material. Do not edit files inside it.
@@ -44,7 +44,7 @@
 #   ---
 #   ## eino Framework Reference
 #
-#   This project uses the eino framework (github.com/cloudwego/eino).
+#   This project uses the eino framework (github.com/czasg/eino).
 #   The full framework source is available locally in `_eino/`:
 #
 #   - `_eino/eino/`          — core framework (components, graph, compose, callbacks)
@@ -63,9 +63,9 @@ PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$PROJECT_ROOT"
 
 EINO_DIR="_eino"
-EINO_REPO="https://github.com/cloudwego/eino"
-EINO_EXT_REPO="https://github.com/cloudwego/eino-ext"
-EINO_EXAMPLES_REPO="https://github.com/cloudwego/eino-examples"
+EINO_REPO="https://github.com/czasg/eino"
+EINO_EXT_REPO="https://github.com/czasg/eino-ext"
+EINO_EXAMPLES_REPO="https://github.com/czasg/eino-examples"
 
 # Parse flags
 RESET=false
@@ -137,9 +137,9 @@ checked out for use by AI coding assistants (Claude Code, Cursor, Copilot, etc.)
 
 | Directory      | Repository                              | Purpose                        |
 |----------------|-----------------------------------------|--------------------------------|
-| `eino/`        | github.com/cloudwego/eino               | Core framework source          |
-| `eino-ext/`    | github.com/cloudwego/eino-ext           | Components and integrations    |
-| `eino-examples/` | github.com/cloudwego/eino-examples    | Patterns, recipes, and samples |
+| `eino/`        | github.com/czasg/eino               | Core framework source          |
+| `eino-ext/`    | github.com/czasg/eino-ext           | Components and integrations    |
+| `eino-examples/` | github.com/czasg/eino-examples    | Patterns, recipes, and samples |
 
 **Do not edit files here.** This directory is in `.gitignore` and is never committed.
 
@@ -165,7 +165,7 @@ echo "---"
 cat <<'PROMPT'
 ## eino Framework Reference
 
-This project uses the eino framework (github.com/cloudwego/eino).
+This project uses the eino framework (github.com/czasg/eino).
 The full framework source is available locally in `_eino/`:
 
 - `_eino/eino/`          — core framework (components, graph, compose, callbacks)

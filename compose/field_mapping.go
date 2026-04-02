@@ -23,9 +23,9 @@ import (
 	"runtime/debug"
 	"strings"
 
-	"github.com/cloudwego/eino/internal/generic"
-	"github.com/cloudwego/eino/internal/safe"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/internal/generic"
+	"github.com/czasg/eino/internal/safe"
+	"github.com/czasg/eino/schema"
 )
 
 type FieldMapping struct {

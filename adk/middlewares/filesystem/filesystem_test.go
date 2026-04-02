@@ -26,10 +26,10 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/cloudwego/eino/adk"
-	"github.com/cloudwego/eino/adk/filesystem"
-	"github.com/cloudwego/eino/components/tool"
-	"github.com/cloudwego/eino/schema"
+	"github.com/czasg/eino/adk"
+	"github.com/czasg/eino/adk/filesystem"
+	"github.com/czasg/eino/components/tool"
+	"github.com/czasg/eino/schema"
 )
 
 // setupTestBackend creates a test backend with some initial files
