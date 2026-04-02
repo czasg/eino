@@ -24,9 +24,9 @@ import (
 	"github.com/bytedance/sonic"
 	"github.com/eino-contrib/jsonschema"
 
-	"github.com/czasg/eino/components/tool"
-	"github.com/czasg/eino/internal/generic"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/components/tool"
+	"github.com/cloudwego/eino/internal/generic"
+	"github.com/cloudwego/eino/schema"
 )
 
 // InvokeFunc is the function type for the tool.

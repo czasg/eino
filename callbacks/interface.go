@@ -17,7 +17,7 @@
 package callbacks
 
 import (
-	"github.com/czasg/eino/internal/callbacks"
+	"github.com/cloudwego/eino/internal/callbacks"
 )
 
 // RunInfo describes the entity that triggered a callback. Always nil-check

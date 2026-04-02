@@ -29,13 +29,13 @@ import (
 
 	"github.com/bytedance/sonic"
 
-	"github.com/czasg/eino/adk/internal"
-	"github.com/czasg/eino/components/model"
-	"github.com/czasg/eino/components/prompt"
-	"github.com/czasg/eino/components/tool"
-	"github.com/czasg/eino/compose"
-	"github.com/czasg/eino/internal/safe"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/adk/internal"
+	"github.com/cloudwego/eino/components/model"
+	"github.com/cloudwego/eino/components/prompt"
+	"github.com/cloudwego/eino/components/tool"
+	"github.com/cloudwego/eino/compose"
+	"github.com/cloudwego/eino/internal/safe"
+	"github.com/cloudwego/eino/schema"
 )
 
 type chatModelAgentExecCtx struct {

@@ -20,11 +20,11 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/czasg/eino/callbacks"
-	"github.com/czasg/eino/components/model"
-	"github.com/czasg/eino/flow/agent"
-	"github.com/czasg/eino/schema"
-	template "github.com/czasg/eino/utils/callbacks"
+	"github.com/cloudwego/eino/callbacks"
+	"github.com/cloudwego/eino/components/model"
+	"github.com/cloudwego/eino/flow/agent"
+	"github.com/cloudwego/eino/schema"
+	template "github.com/cloudwego/eino/utils/callbacks"
 )
 
 // MultiAgentCallback is the callback interface for host multi-agent.

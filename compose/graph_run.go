@@ -23,9 +23,9 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/czasg/eino/internal"
-	"github.com/czasg/eino/internal/core"
-	"github.com/czasg/eino/internal/serialization"
+	"github.com/cloudwego/eino/internal"
+	"github.com/cloudwego/eino/internal/core"
+	"github.com/cloudwego/eino/internal/serialization"
 )
 
 type chanCall struct {

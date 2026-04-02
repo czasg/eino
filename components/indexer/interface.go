@@ -19,7 +19,7 @@ package indexer
 import (
 	"context"
 
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/schema"
 )
 
 // Indexer stores documents (and optionally their vector embeddings) in a

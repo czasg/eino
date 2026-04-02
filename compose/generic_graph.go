@@ -20,7 +20,7 @@ import (
 	"context"
 	"reflect"
 
-	"github.com/czasg/eino/internal/generic"
+	"github.com/cloudwego/eino/internal/generic"
 )
 
 type newGraphOptions struct {

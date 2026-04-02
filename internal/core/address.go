@@ -22,7 +22,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/czasg/eino/internal/generic"
+	"github.com/cloudwego/eino/internal/generic"
 )
 
 // AddressSegmentType defines the type of a segment in an execution address.

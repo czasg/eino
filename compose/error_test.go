@@ -24,7 +24,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/schema"
 )
 
 func TestCommonError(t *testing.T) {

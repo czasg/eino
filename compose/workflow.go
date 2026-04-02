@@ -21,13 +21,13 @@ import (
 	"fmt"
 	"reflect"
 
-	"github.com/czasg/eino/components/document"
-	"github.com/czasg/eino/components/embedding"
-	"github.com/czasg/eino/components/indexer"
-	"github.com/czasg/eino/components/model"
-	"github.com/czasg/eino/components/prompt"
-	"github.com/czasg/eino/components/retriever"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/components/document"
+	"github.com/cloudwego/eino/components/embedding"
+	"github.com/cloudwego/eino/components/indexer"
+	"github.com/cloudwego/eino/components/model"
+	"github.com/cloudwego/eino/components/prompt"
+	"github.com/cloudwego/eino/components/retriever"
+	"github.com/cloudwego/eino/schema"
 )
 
 // WorkflowNode is the node of the Workflow.

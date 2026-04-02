@@ -22,9 +22,9 @@ import (
 	"runtime/debug"
 	"sync"
 
-	"github.com/czasg/eino/internal/core"
-	"github.com/czasg/eino/internal/safe"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/internal/core"
+	"github.com/cloudwego/eino/internal/safe"
+	"github.com/cloudwego/eino/schema"
 )
 
 type workflowAgentMode int

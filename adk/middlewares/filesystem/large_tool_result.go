@@ -27,10 +27,10 @@ import (
 
 	"github.com/slongfield/pyfmt"
 
-	"github.com/czasg/eino/adk/filesystem"
-	"github.com/czasg/eino/adk/internal"
-	"github.com/czasg/eino/compose"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/adk/filesystem"
+	"github.com/cloudwego/eino/adk/internal"
+	"github.com/cloudwego/eino/compose"
+	"github.com/cloudwego/eino/schema"
 )
 
 type toolResultOffloadingConfig struct {

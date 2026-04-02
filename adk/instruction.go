@@ -21,7 +21,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/czasg/eino/adk/internal"
+	"github.com/cloudwego/eino/adk/internal"
 )
 
 const (

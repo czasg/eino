@@ -16,7 +16,7 @@
 
 package model
 
-import "github.com/czasg/eino/schema"
+import "github.com/cloudwego/eino/schema"
 
 // Options is the common options for the model.
 type Options struct {

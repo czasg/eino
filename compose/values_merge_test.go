@@ -25,7 +25,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/schema"
 )
 
 func Test_mergeValues(t *testing.T) {

@@ -22,15 +22,15 @@ import (
 	"fmt"
 	"reflect"
 
-	"github.com/czasg/eino/components/document"
-	"github.com/czasg/eino/components/embedding"
-	"github.com/czasg/eino/components/indexer"
-	"github.com/czasg/eino/components/model"
-	"github.com/czasg/eino/components/prompt"
-	"github.com/czasg/eino/components/retriever"
-	"github.com/czasg/eino/internal/generic"
-	"github.com/czasg/eino/internal/gmap"
-	"github.com/czasg/eino/internal/gslice"
+	"github.com/cloudwego/eino/components/document"
+	"github.com/cloudwego/eino/components/embedding"
+	"github.com/cloudwego/eino/components/indexer"
+	"github.com/cloudwego/eino/components/model"
+	"github.com/cloudwego/eino/components/prompt"
+	"github.com/cloudwego/eino/components/retriever"
+	"github.com/cloudwego/eino/internal/generic"
+	"github.com/cloudwego/eino/internal/gmap"
+	"github.com/cloudwego/eino/internal/gslice"
 )
 
 // NewChain create a chain with input/output type.

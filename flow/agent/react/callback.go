@@ -18,8 +18,8 @@
 package react
 
 import (
-	"github.com/czasg/eino/callbacks"
-	template "github.com/czasg/eino/utils/callbacks"
+	"github.com/cloudwego/eino/callbacks"
+	template "github.com/cloudwego/eino/utils/callbacks"
 )
 
 // BuildAgentCallback builds a callback handler for agent.

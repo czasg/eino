@@ -19,9 +19,9 @@ package utils
 import (
 	"context"
 
-	"github.com/czasg/eino/components/tool"
-	"github.com/czasg/eino/compose"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/components/tool"
+	"github.com/cloudwego/eino/compose"
+	"github.com/cloudwego/eino/schema"
 )
 
 // ErrorHandler converts a tool error into a string response.

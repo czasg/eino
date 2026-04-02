@@ -27,10 +27,10 @@ import (
 	"github.com/google/uuid"
 	"github.com/slongfield/pyfmt"
 
-	"github.com/czasg/eino/adk"
-	"github.com/czasg/eino/adk/filesystem"
-	"github.com/czasg/eino/components/tool"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/adk"
+	"github.com/cloudwego/eino/adk/filesystem"
+	"github.com/cloudwego/eino/components/tool"
+	"github.com/cloudwego/eino/schema"
 )
 
 // Config is the configuration for tool reduction middleware.

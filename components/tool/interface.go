@@ -19,7 +19,7 @@ package tool
 import (
 	"context"
 
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/schema"
 )
 
 // BaseTool provides the metadata that a ChatModel uses to decide whether and

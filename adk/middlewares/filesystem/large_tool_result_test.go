@@ -24,8 +24,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/czasg/eino/compose"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/compose"
+	"github.com/cloudwego/eino/schema"
 )
 
 // mockBackend is a simple in-memory backend for testing

@@ -24,7 +24,7 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/czasg/eino/adk/filesystem"
+	"github.com/cloudwego/eino/adk/filesystem"
 )
 
 const skillFileName = "SKILL.md"

@@ -23,10 +23,10 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/czasg/eino/components/model"
-	"github.com/czasg/eino/compose"
-	"github.com/czasg/eino/flow/agent"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/components/model"
+	"github.com/cloudwego/eino/compose"
+	"github.com/cloudwego/eino/flow/agent"
+	"github.com/cloudwego/eino/schema"
 )
 
 // MultiAgent is a host multi-agent system.

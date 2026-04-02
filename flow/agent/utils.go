@@ -19,8 +19,8 @@ package agent
 import (
 	"errors"
 
-	"github.com/czasg/eino/components/model"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/components/model"
+	"github.com/cloudwego/eino/schema"
 )
 
 // ChatModelWithTools returns a chat model configured with tool schemas.

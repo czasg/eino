@@ -16,7 +16,7 @@
 
 package adk
 
-import "github.com/czasg/eino/callbacks"
+import "github.com/cloudwego/eino/callbacks"
 
 type options struct {
 	sharedParentSession  bool

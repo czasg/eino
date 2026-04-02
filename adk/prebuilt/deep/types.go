@@ -20,8 +20,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/czasg/eino/adk"
-	"github.com/czasg/eino/components/tool"
+	"github.com/cloudwego/eino/adk"
+	"github.com/cloudwego/eino/components/tool"
 )
 
 const (

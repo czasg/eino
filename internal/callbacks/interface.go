@@ -19,8 +19,8 @@ package callbacks
 import (
 	"context"
 
-	"github.com/czasg/eino/components"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/components"
+	"github.com/cloudwego/eino/schema"
 )
 
 type RunInfo struct {

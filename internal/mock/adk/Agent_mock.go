@@ -29,7 +29,7 @@ import (
 	context "context"
 	reflect "reflect"
 
-	adk "github.com/czasg/eino/adk"
+	adk "github.com/cloudwego/eino/adk"
 	gomock "go.uber.org/mock/gomock"
 )
 

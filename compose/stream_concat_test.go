@@ -23,8 +23,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/czasg/eino/internal"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/internal"
+	"github.com/cloudwego/eino/schema"
 )
 
 type tStreamConcatItemForTest struct {

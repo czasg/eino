@@ -26,11 +26,11 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/czasg/eino/adk"
-	"github.com/czasg/eino/adk/internal"
-	"github.com/czasg/eino/components/model"
-	"github.com/czasg/eino/components/tool"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/adk"
+	"github.com/cloudwego/eino/adk/internal"
+	"github.com/cloudwego/eino/components/model"
+	"github.com/cloudwego/eino/components/tool"
+	"github.com/cloudwego/eino/schema"
 )
 
 type inMemoryBackend struct {

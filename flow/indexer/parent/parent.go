@@ -22,9 +22,9 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/czasg/eino/components/document"
-	"github.com/czasg/eino/components/indexer"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/components/document"
+	"github.com/cloudwego/eino/components/indexer"
+	"github.com/cloudwego/eino/schema"
 )
 
 // Config configures the parent indexer that assigns IDs to sub-documents.

@@ -22,9 +22,9 @@ import (
 	"runtime/debug"
 	"sync"
 
-	"github.com/czasg/eino/components"
-	"github.com/czasg/eino/internal/safe"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/components"
+	"github.com/cloudwego/eino/internal/safe"
+	"github.com/cloudwego/eino/schema"
 )
 
 func init() {

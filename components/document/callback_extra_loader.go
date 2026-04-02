@@ -17,8 +17,8 @@
 package document
 
 import (
-	"github.com/czasg/eino/callbacks"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/callbacks"
+	"github.com/cloudwego/eino/schema"
 )
 
 // LoaderCallbackInput is the input for the loader callback.

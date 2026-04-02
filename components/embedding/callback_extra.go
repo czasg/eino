@@ -17,7 +17,7 @@
 package embedding
 
 import (
-	"github.com/czasg/eino/callbacks"
+	"github.com/cloudwego/eino/callbacks"
 )
 
 // TokenUsage is the token usage for the embedding.

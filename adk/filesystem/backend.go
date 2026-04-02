@@ -20,7 +20,7 @@ package filesystem
 import (
 	"context"
 
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/schema"
 )
 
 // FileInfo represents basic file metadata information.

@@ -23,11 +23,11 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/czasg/eino/callbacks"
-	"github.com/czasg/eino/components/retriever"
-	"github.com/czasg/eino/compose"
-	"github.com/czasg/eino/flow/retriever/utils"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/callbacks"
+	"github.com/cloudwego/eino/components/retriever"
+	"github.com/cloudwego/eino/compose"
+	"github.com/cloudwego/eino/flow/retriever/utils"
+	"github.com/cloudwego/eino/schema"
 )
 
 var rrf = func(ctx context.Context, result map[string][]*schema.Document) ([]*schema.Document, error) {

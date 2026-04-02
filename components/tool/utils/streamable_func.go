@@ -22,9 +22,9 @@ import (
 
 	"github.com/bytedance/sonic"
 
-	"github.com/czasg/eino/components/tool"
-	"github.com/czasg/eino/internal/generic"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/components/tool"
+	"github.com/cloudwego/eino/internal/generic"
+	"github.com/cloudwego/eino/schema"
 )
 
 // StreamFunc is the function type for the streamable tool.

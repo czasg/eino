@@ -17,7 +17,7 @@
 package compose
 
 import (
-	"github.com/czasg/eino/components"
+	"github.com/cloudwego/eino/components"
 )
 
 type component = components.Component

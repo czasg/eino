@@ -19,7 +19,7 @@ package document
 import (
 	"context"
 
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/schema"
 )
 
 // Source identifies the external location of a document.

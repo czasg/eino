@@ -26,13 +26,13 @@ import (
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
 
-	"github.com/czasg/eino/adk"
-	"github.com/czasg/eino/components/model"
-	"github.com/czasg/eino/components/tool"
-	"github.com/czasg/eino/compose"
-	mockAdk "github.com/czasg/eino/internal/mock/adk"
-	mockModel "github.com/czasg/eino/internal/mock/components/model"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/adk"
+	"github.com/cloudwego/eino/components/model"
+	"github.com/cloudwego/eino/components/tool"
+	"github.com/cloudwego/eino/compose"
+	mockAdk "github.com/cloudwego/eino/internal/mock/adk"
+	mockModel "github.com/cloudwego/eino/internal/mock/components/model"
+	"github.com/cloudwego/eino/schema"
 )
 
 // TestNewPlanner tests the NewPlanner function with ChatModelWithFormattedOutput

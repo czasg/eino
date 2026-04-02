@@ -26,11 +26,11 @@ import (
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
 
-	"github.com/czasg/eino/components/prompt"
-	"github.com/czasg/eino/internal/mock/components/embedding"
-	"github.com/czasg/eino/internal/mock/components/indexer"
-	"github.com/czasg/eino/internal/mock/components/model"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/components/prompt"
+	"github.com/cloudwego/eino/internal/mock/components/embedding"
+	"github.com/cloudwego/eino/internal/mock/components/indexer"
+	"github.com/cloudwego/eino/internal/mock/components/model"
+	"github.com/cloudwego/eino/schema"
 )
 
 func TestWorkflow(t *testing.T) {

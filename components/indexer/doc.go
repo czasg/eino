@@ -26,7 +26,7 @@
 // Concrete implementations (VikingDB, Milvus, Elasticsearch, …) live in
 // eino-ext:
 //
-//	github.com/czasg/eino-ext/components/indexer/
+//	github.com/cloudwego/eino-ext/components/indexer/
 //
 // # Vector Dimension Consistency
 //

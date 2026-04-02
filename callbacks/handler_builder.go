@@ -19,7 +19,7 @@ package callbacks
 import (
 	"context"
 
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/schema"
 )
 
 // HandlerBuilder constructs a [Handler] by registering callback functions for

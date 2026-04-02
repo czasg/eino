@@ -22,8 +22,8 @@ import (
 	"reflect"
 	"sync"
 
-	"github.com/czasg/eino/internal/generic"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/internal/generic"
+	"github.com/cloudwego/eino/schema"
 )
 
 // GenLocalState is a function that generates the state.

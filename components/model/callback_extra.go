@@ -17,8 +17,8 @@
 package model
 
 import (
-	"github.com/czasg/eino/callbacks"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/callbacks"
+	"github.com/cloudwego/eino/schema"
 )
 
 // TokenUsage is the token usage for the model.

@@ -20,8 +20,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/czasg/eino/components/retriever"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/components/retriever"
+	"github.com/cloudwego/eino/schema"
 )
 
 // Config configures the parent retriever.

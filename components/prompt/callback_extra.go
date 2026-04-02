@@ -17,8 +17,8 @@
 package prompt
 
 import (
-	"github.com/czasg/eino/callbacks"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/callbacks"
+	"github.com/cloudwego/eino/schema"
 )
 
 // CallbackInput is the input for the callback.

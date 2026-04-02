@@ -20,7 +20,7 @@ import (
 	"context"
 	"io"
 
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/schema"
 )
 
 const (

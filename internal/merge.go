@@ -20,7 +20,7 @@ import (
 	"fmt"
 	"reflect"
 
-	"github.com/czasg/eino/internal/generic"
+	"github.com/cloudwego/eino/internal/generic"
 )
 
 var mergeFuncs = map[reflect.Type]any{}

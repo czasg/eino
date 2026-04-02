@@ -21,8 +21,8 @@ import (
 	"errors"
 	"reflect"
 
-	"github.com/czasg/eino/components"
-	"github.com/czasg/eino/internal/generic"
+	"github.com/cloudwego/eino/components"
+	"github.com/cloudwego/eino/internal/generic"
 )
 
 // the info of most original executable object directly provided by the user

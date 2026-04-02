@@ -19,9 +19,9 @@ package callbacks
 import (
 	"context"
 
-	"github.com/czasg/eino/components"
-	"github.com/czasg/eino/internal/callbacks"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/components"
+	"github.com/cloudwego/eino/internal/callbacks"
+	"github.com/cloudwego/eino/schema"
 )
 
 // OnStart Fast inject callback input / output aspect for component developer

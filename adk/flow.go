@@ -24,11 +24,11 @@ import (
 	"runtime/debug"
 	"strings"
 
-	"github.com/czasg/eino/callbacks"
-	"github.com/czasg/eino/compose"
-	icb "github.com/czasg/eino/internal/callbacks"
-	"github.com/czasg/eino/internal/safe"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/callbacks"
+	"github.com/cloudwego/eino/compose"
+	icb "github.com/cloudwego/eino/internal/callbacks"
+	"github.com/cloudwego/eino/internal/safe"
+	"github.com/cloudwego/eino/schema"
 )
 
 type HistoryEntry struct {

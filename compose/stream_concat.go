@@ -20,8 +20,8 @@ import (
 	"errors"
 	"io"
 
-	"github.com/czasg/eino/internal"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/internal"
+	"github.com/cloudwego/eino/schema"
 )
 
 // RegisterStreamChunkConcatFunc registers a function to concat stream chunks.

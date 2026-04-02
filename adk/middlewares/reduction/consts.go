@@ -17,7 +17,7 @@
 // Package reduction provides middlewares to trim context and clear tool results.
 package reduction
 
-import "github.com/czasg/eino/adk/internal"
+import "github.com/cloudwego/eino/adk/internal"
 
 const (
 	truncFmt = `<persisted-output>

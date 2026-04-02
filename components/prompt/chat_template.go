@@ -19,9 +19,9 @@ package prompt
 import (
 	"context"
 
-	"github.com/czasg/eino/callbacks"
-	"github.com/czasg/eino/components"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/callbacks"
+	"github.com/cloudwego/eino/components"
+	"github.com/cloudwego/eino/schema"
 )
 
 // DefaultChatTemplate is the default chat template implementation.

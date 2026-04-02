@@ -19,7 +19,7 @@ package prompt
 import (
 	"context"
 
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/schema"
 )
 
 var _ ChatTemplate = &DefaultChatTemplate{}

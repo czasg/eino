@@ -20,8 +20,8 @@ import (
 	"encoding/gob"
 	"reflect"
 
-	"github.com/czasg/eino/internal/generic"
-	"github.com/czasg/eino/internal/serialization"
+	"github.com/cloudwego/eino/internal/generic"
+	"github.com/cloudwego/eino/internal/serialization"
 )
 
 func init() {

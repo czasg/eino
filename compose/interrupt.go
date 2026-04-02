@@ -23,8 +23,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/czasg/eino/internal/core"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/internal/core"
+	"github.com/cloudwego/eino/schema"
 )
 
 // WithInterruptBeforeNodes instructs to interrupt before the given nodes.

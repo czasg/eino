@@ -19,9 +19,9 @@ package adk
 import (
 	"context"
 
-	"github.com/czasg/eino/callbacks"
-	"github.com/czasg/eino/components"
-	icb "github.com/czasg/eino/internal/callbacks"
+	"github.com/cloudwego/eino/callbacks"
+	"github.com/cloudwego/eino/components"
+	icb "github.com/cloudwego/eino/internal/callbacks"
 )
 
 // AgentCallbackInput represents the input passed to agent callbacks during OnStart.

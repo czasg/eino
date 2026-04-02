@@ -23,10 +23,10 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/czasg/eino/callbacks"
-	"github.com/czasg/eino/components"
-	"github.com/czasg/eino/components/retriever"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/callbacks"
+	"github.com/cloudwego/eino/components"
+	"github.com/cloudwego/eino/components/retriever"
+	"github.com/cloudwego/eino/schema"
 )
 
 // RetrieveTask is a task for retrieving documents.

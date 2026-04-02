@@ -25,8 +25,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/czasg/eino/internal/callbacks"
-	"github.com/czasg/eino/schema"
+	"github.com/cloudwego/eino/internal/callbacks"
+	"github.com/cloudwego/eino/schema"
 )
 
 func TestAspectInject(t *testing.T) {

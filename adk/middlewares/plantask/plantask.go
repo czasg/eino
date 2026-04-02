@@ -21,7 +21,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/czasg/eino/adk"
+	"github.com/cloudwego/eino/adk"
 )
 
 // Config is the configuration for the tool search middleware.
