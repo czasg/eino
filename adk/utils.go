@@ -188,10 +188,11 @@ func copyAgentEvent(ae *AgentEvent) *AgentEvent {
 	copy(rp, ae.RunPath)
 
 	copied := &AgentEvent{
-		AgentName: ae.AgentName,
-		RunPath:   rp,
-		Action:    ae.Action,
-		Err:       ae.Err,
+		AgentName:  ae.AgentName,
+		ToolCallID: ae.ToolCallID,
+		RunPath:    rp,
+		Action:     ae.Action,
+		Err:        ae.Err,
 	}
 
 	if ae.Output == nil {

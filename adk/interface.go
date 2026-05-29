@@ -222,7 +222,8 @@ type runStepSerialization struct {
 
 // AgentEvent CheckpointSchema: persisted via serialization.RunCtx (gob).
 type AgentEvent struct {
-	AgentName string
+	AgentName  string
+	ToolCallID string
 
 	// RunPath represents the execution path from root agent to the current event source.
 	// This field is managed entirely by the eino framework and cannot be set by end-users

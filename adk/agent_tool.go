@@ -195,6 +195,7 @@ func (at *agentTool) InvokableRun(ctx context.Context, argumentsInJSON string, o
 					rp = append(rp, event.RunPath...)
 					event.RunPath = rp
 				}
+				event.ToolCallID = compose.GetToolCallID(ctx)
 				tmp := copyAgentEvent(event)
 				gen.Send(event)
 				event = tmp

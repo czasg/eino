@@ -356,6 +356,7 @@ func (h *eventSenderToolHandler) WrapInvokableToolCall(next compose.InvokableToo
 		prePopAction := popToolGenAction(ctx, toolName)
 		msg := schema.ToolMessage(output.Result, callID, schema.WithToolName(toolName))
 		event := EventFromMessage(msg, nil, schema.Tool, toolName)
+		event.ToolCallID = input.CallID
 		if prePopAction != nil {
 			event.Action = prePopAction
 		}
@@ -392,6 +393,7 @@ func (h *eventSenderToolHandler) WrapStreamableToolCall(next compose.StreamableT
 		}
 		msgStream := schema.StreamReaderWithConvert(streams[0], cvt)
 		event := EventFromMessage(nil, msgStream, schema.Tool, toolName)
+		event.ToolCallID = input.CallID
 		event.Action = prePopAction
 
 		execCtx := getChatModelAgentExecCtx(ctx)
@@ -425,6 +427,7 @@ func (h *eventSenderToolHandler) WrapEnhancedInvokableToolCall(next compose.Enha
 			return nil, err
 		}
 		event := EventFromMessage(msg, nil, schema.Tool, toolName)
+		event.ToolCallID = input.CallID
 		if prePopAction != nil {
 			event.Action = prePopAction
 		}
@@ -467,6 +470,7 @@ func (h *eventSenderToolHandler) WrapEnhancedStreamableToolCall(next compose.Enh
 		}
 		msgStream := schema.StreamReaderWithConvert(streams[0], cvt)
 		event := EventFromMessage(nil, msgStream, schema.Tool, toolName)
+		event.ToolCallID = input.CallID
 		event.Action = prePopAction
 
 		execCtx := getChatModelAgentExecCtx(ctx)
